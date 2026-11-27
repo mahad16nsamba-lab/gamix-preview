@@ -1,2 +1,1 @@
-# gamix-preview
-Gamix static preview; online accounts and Guilds are not yet available
+Gamix static preview. Accounts and online Guilds are not available yet.
